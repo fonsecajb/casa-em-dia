@@ -54,7 +54,7 @@ No mesmo projeto Google Cloud:
 3. Clique em **Criar arquivo de dados nesta pasta** para iniciar um arquivo no Drive. Para dados que já existem em outro dispositivo ou perfil, escolha **Abrir arquivo existente** e selecione o JSON correto.
 4. Aguarde a mensagem **Sincronizado com o Google Drive** antes de fechar a página.
 
-Ao reabrir, o aplicativo tenta carregar os dados automaticamente. Se o Google pedir nova autorização, clique em **Salvar alterações**; com o arquivo já conectado, o app conclui o acesso e carrega os dados. Cada pessoa que usará os mesmos dados precisa estar autorizada no app de teste e ter permissão de edição no arquivo ou pasta compartilhada do Drive. O compartilhamento é controlado pelo Google Drive.
+Ao reabrir, o aplicativo tenta carregar os dados automaticamente. O botão **Carregar do Drive**, na tela inicial, permite tentar o carregamento novamente. Se o Google pedir nova autorização, use-o para autorizar e carregar os dados. Cada pessoa que usará os mesmos dados precisa estar autorizada no app de teste e ter permissão de edição no arquivo ou pasta compartilhada do Drive. O compartilhamento é controlado pelo Google Drive.
 
 O token de acesso não é mantido depois que a página fecha. O app tenta restabelecer o acesso ao abrir; alterações são sincronizadas automaticamente enquanto houver autorização. **Salvar alterações** também força uma gravação manual no Drive. Faça backups periódicos.
 

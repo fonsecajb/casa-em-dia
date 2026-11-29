@@ -39,7 +39,7 @@ No aplicativo:
 3. Clique em **Criar arquivo de dados nesta pasta** para gravar os dados deste navegador, ou em **Abrir arquivo existente** para selecionar um arquivo já compartilhado.
 4. Aguarde a confirmação de sincronização antes de fechar o app.
 
-Ao abrir o app de novo, ele tenta carregar o arquivo automaticamente. Se o Google solicitar autorização, use o botão **Salvar alterações** no topo; depois disso, cada alteração salva no app é sincronizada. O mesmo botão força uma gravação manual. Para compartilhar o arquivo, conceda acesso somente às pessoas autorizadas, com permissão de edição para quem fará lançamentos. Contas em modo OAuth de teste também precisam estar listadas como usuárias de teste.
+Ao abrir o app de novo, ele tenta carregar o arquivo automaticamente. Se precisar tentar novamente ou o Google solicitar autorização, use **Carregar do Drive** na tela inicial. Depois da autorização, cada alteração salva no app é sincronizada. O mesmo botão força uma gravação manual. Para compartilhar o arquivo, conceda acesso somente às pessoas autorizadas, com permissão de edição para quem fará lançamentos. Contas em modo OAuth de teste também precisam estar listadas como usuárias de teste.
 
 ## Backups
 
