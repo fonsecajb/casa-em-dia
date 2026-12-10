@@ -11,7 +11,7 @@ O projeto é uma página estática: HTML, CSS e JavaScript em um único arquivo,
 - Mantém o mês de referência visível e permite navegar entre meses.
 - Cadastra moradoras e permite excluí-las definitivamente, removendo junto seus lançamentos e ajustes vinculados para não deixar registros órfãos.
 - Gera previsões mensais de mensalidades, receitas recorrentes e despesas padronizadas. Os lançamentos podem ser confirmados como pagos ou recebidos.
-- Mostra mensalidades em aberto, livro-caixa, rateios individuais, evolução do Fundo e relatórios mensais exportáveis.
+- Mostra mensalidades em aberto, rateios individuais, evolução do Fundo e relatórios mensais exportáveis; permite filtrar o livro-caixa por mês, intervalo ou todo o período disponível.
 - Permite registrar devoluções e perdas do saldo individual do Fundo dentro dos limites apresentados no aplicativo.
 - Oferece backup e restauração em JSON.
 - Pode sincronizar os dados com um arquivo JSON em uma pasta escolhida do Google Drive.
@@ -71,3 +71,4 @@ O GitHub Pages publica o `index.html` na raiz do repositório. Para manter o sit
 ## Privacidade e limites
 
 O repositório e o código do aplicativo são públicos. Não inclua neste repositório backups, nomes e dados financeiros das moradoras, chaves de API, arquivos de prestação de contas ou documentos contratuais. O aplicativo não processa pagamentos, não substitui conferência contábil e não possui autenticação própria; a autorização dos dados no Drive depende das permissões configuradas no Google.
+

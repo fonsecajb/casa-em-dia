@@ -16,7 +16,7 @@ O aluguel vence no próprio mês de uso. A energia é uma despesa do Fundo.
 
 Selecione o mês e clique em **Gerar receitas e despesas**. O aplicativo cria previsões de mensalidades para as moradoras ativas e lança receitas e despesas recorrentes uma vez por mês. Elas ficam pendentes até a confirmação.
 
-Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confirme os recebimentos e os demais pagamentos. A data registrada na confirmação compõe o histórico financeiro.
+Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confirme os recebimentos e os demais pagamentos. A data registrada na confirmação compõe o histórico financeiro. Para consultar um mês ou intervalo, use os campos **De/Até**; **Todo o período** mostra os lançamentos disponíveis até o mês ativo.
 
 ## 4. Confira a prestação de contas
 
@@ -44,3 +44,4 @@ Ao abrir o app de novo, ele tenta carregar o arquivo automaticamente. Se precisa
 ## Backups
 
 Use **Backup** ou **Exportar backup JSON** regularmente. O backup contém dados financeiros; guarde-o em local privado e não o envie ao repositório público.
+
