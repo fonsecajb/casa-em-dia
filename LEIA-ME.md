@@ -16,13 +16,13 @@ A competência padrão começa no dia 10 e termina no dia 9 seguinte; configure 
 
 Selecione o mês e clique em **Gerar receitas e despesas**. O aplicativo cria previsões de mensalidades para as moradoras ativas e lança receitas e despesas recorrentes uma vez por mês. Elas ficam pendentes até a confirmação.
 
-Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confirme os recebimentos e os demais pagamentos. A data registrada na confirmação compõe o histórico financeiro. Para consultar um mês ou intervalo, use os campos **De/Até**; **Todo o período** mostra os lançamentos disponíveis até o mês ativo.
+Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confirme os recebimentos e os demais pagamentos. Use **Editar valor** ao lado de qualquer lançamento para corrigir seu valor, mantendo a data, a competência e a situação. A data registrada na confirmação compõe o histórico financeiro. Para consultar um mês ou intervalo, use os campos **De/Até**; **Todo o período** mostra os lançamentos disponíveis até o mês ativo.
 
 ## 4. Confira a prestação de contas
 
 O resumo, os saldos e o relatório respeitam o mês de referência selecionado. Use **Baixar relatório** para gerar um HTML que pode ser arquivado ou impresso. Confira os lançamentos e os valores calculados antes de cobrar, pagar ou devolver quantias.
 
-O resultado de referência do Fundo considera os rateios recebidos menos o aluguel e as despesas marcadas para abatimento pré-Fundo, apenas depois de confirmadas. Se o resultado for negativo, o caixa operacional o absorve primeiro; o que faltar é coberto pelo Fundo. A retenção obrigatória considera três moradoras e pode ser completada com recursos livres do Fundo, sem consumir a retenção já reservada. A evolução parte do Fundo livre do período anterior. Consulte o Termo para validar as regras.
+O resultado de referência do Fundo considera os rateios recebidos menos o aluguel e as despesas marcadas para abatimento pré-Fundo, apenas depois de confirmadas. Se o resultado for negativo, o caixa operacional o absorve primeiro; o que faltar é coberto pelo Fundo. A taxa permanente para reparos é calculada automaticamente: 10% de (três mensalidades de referência menos os valores de referência de aluguel, condomínio e internet), independentemente de pagamento. Essa retenção não é devolvida e destina-se a reparos futuros. A evolução parte do Fundo livre do período anterior. Consulte o Termo para validar as regras.
 
 ## 5. Devoluções e encerramento
 
