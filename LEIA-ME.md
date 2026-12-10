@@ -22,7 +22,7 @@ Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confir
 
 O resumo, os saldos e o relatório respeitam o mês de referência selecionado. Use **Baixar relatório** para gerar um HTML que pode ser arquivado ou impresso. Confira os lançamentos e os valores calculados antes de cobrar, pagar ou devolver quantias.
 
-O aporte de referência do Fundo considera os rateios recebidos menos o aluguel repassado e as despesas marcadas para abatimento pré-Fundo. A retenção obrigatória é calculada sobre o aporte; despesas pagas pelo Fundo são deduzidas para chegar ao Fundo livre. Consulte o Termo para validar as regras.
+O aporte de referência do Fundo considera os rateios recebidos menos o aluguel repassado e as despesas de Caixa marcadas para abatimento pré-Fundo, depois da confirmação do pagamento. O aluguel é abatido uma única vez. A retenção obrigatória é calculada sobre o aporte; despesas pagas pelo Fundo são deduzidas depois. Consulte o Termo para validar as regras.
 
 ## 5. Devoluções e encerramento
 
@@ -44,4 +44,3 @@ Ao abrir o app de novo, ele tenta carregar o arquivo automaticamente. Se precisa
 ## Backups
 
 Use **Backup** ou **Exportar backup JSON** regularmente. O backup contém dados financeiros; guarde-o em local privado e não o envie ao repositório público.
-

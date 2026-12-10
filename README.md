@@ -29,7 +29,7 @@ A mensalidade vence dentro do mês de uso (dia 10 por padrão). Os cadastros e l
 
 ## Regras financeiras consideradas
 
-O cálculo do aporte de referência do Fundo parte dos rateios recebidos e desconta o aluguel repassado ao locador e as despesas marcadas para abatimento antes do Fundo. Sobre o aporte incide a retenção obrigatória configurada; em seguida, são descontadas as despesas custeadas pelo Fundo para apurar o Fundo livre. A energia é registrada como despesa do Fundo. As regras de rateio e vacância e o valor final devem ser conferidos com o Termo e com os lançamentos confirmados.
+O aporte de referência do Fundo parte dos rateios recebidos e desconta o aluguel repassado ao locador e as despesas de Caixa marcadas para abatimento pré-Fundo, somente depois de confirmadas. O aluguel é abatido uma única vez; despesas do próprio Fundo são deduzidas após a retenção obrigatória. A energia é registrada como despesa do Fundo. Confira o resultado com o Termo e os lançamentos confirmados.
 
 O relatório e a evolução financeira são limitados ao mês de referência selecionado. Confirme os valores antes de cobrar ou devolver qualquer quantia.
 
@@ -71,4 +71,3 @@ O GitHub Pages publica o `index.html` na raiz do repositório. Para manter o sit
 ## Privacidade e limites
 
 O repositório e o código do aplicativo são públicos. Não inclua neste repositório backups, nomes e dados financeiros das moradoras, chaves de API, arquivos de prestação de contas ou documentos contratuais. O aplicativo não processa pagamentos, não substitui conferência contábil e não possui autenticação própria; a autorização dos dados no Drive depende das permissões configuradas no Google.
-
