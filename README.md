@@ -25,11 +25,11 @@ O projeto é uma página estática: HTML, CSS e JavaScript em um único arquivo,
 5. Confirme os recebimentos e pagamentos para que sejam considerados nos demonstrativos.
 6. Baixe a prestação de contas HTML quando precisar arquivar ou imprimir o relatório.
 
-A mensalidade vence dentro do mês de uso (dia 10 por padrão). Os cadastros e lançamentos de meses anteriores permanecem no histórico.
+A competência começa no dia 10 e termina no dia 9 seguinte, por padrão; o início pode ser alterado em **Moradoras e regras**. A mensalidade vence no primeiro dia da competência. Uma moradora que encerrou o contrato antes desse dia não recebe cobrança automática no período.
 
 ## Regras financeiras consideradas
 
-O aporte de referência do Fundo parte dos rateios recebidos e desconta o aluguel repassado ao locador e as despesas de Caixa marcadas para abatimento pré-Fundo, somente depois de confirmadas. O aluguel é abatido uma única vez; despesas do próprio Fundo são deduzidas após a retenção obrigatória. A energia é registrada como despesa do Fundo. Confira o resultado com o Termo e os lançamentos confirmados.
+O resultado de referência do Fundo parte dos rateios recebidos e desconta o aluguel e as despesas marcadas para abatimento pré-Fundo, somente depois de confirmadas. Déficits são cobertos primeiro pelo caixa operacional e depois pelo Fundo livre. A retenção obrigatória considera três moradoras e, se necessário, é completada com recursos livres do Fundo, sem consumir a retenção já reservada. A evolução carrega o Fundo livre do período anterior. A energia é registrada como despesa do Fundo. Confira o resultado com o Termo e os lançamentos confirmados.
 
 O relatório e a evolução financeira são limitados ao mês de referência selecionado. Confirme os valores antes de cobrar ou devolver qualquer quantia.
 

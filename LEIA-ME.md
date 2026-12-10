@@ -10,7 +10,7 @@ Na aba **Moradoras e regras**, cadastre cada moradora, a data de entrada e, se o
 - Em **Receitas mensais automáticas**, cadastre outras receitas recorrentes, se houver.
 - Confira o valor da mensalidade e os parâmetros do Termo.
 
-O aluguel vence no próprio mês de uso. A energia é uma despesa do Fundo.
+A competência padrão começa no dia 10 e termina no dia 9 seguinte; configure o início em **Moradoras e regras**. A mensalidade vence no primeiro dia da competência. Quem encerrou o contrato antes do início não recebe previsão de mensalidade naquele período. Despesas e receitas recorrentes são geradas dentro dessa janela. A energia é uma despesa do Fundo.
 
 ## 3. Gere os lançamentos do mês
 
@@ -22,7 +22,7 @@ Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confir
 
 O resumo, os saldos e o relatório respeitam o mês de referência selecionado. Use **Baixar relatório** para gerar um HTML que pode ser arquivado ou impresso. Confira os lançamentos e os valores calculados antes de cobrar, pagar ou devolver quantias.
 
-O aporte de referência do Fundo considera os rateios recebidos menos o aluguel repassado e as despesas de Caixa marcadas para abatimento pré-Fundo, depois da confirmação do pagamento. O aluguel é abatido uma única vez. A retenção obrigatória é calculada sobre o aporte; despesas pagas pelo Fundo são deduzidas depois. Consulte o Termo para validar as regras.
+O resultado de referência do Fundo considera os rateios recebidos menos o aluguel e as despesas marcadas para abatimento pré-Fundo, apenas depois de confirmadas. Se o resultado for negativo, o caixa operacional o absorve primeiro; o que faltar é coberto pelo Fundo. A retenção obrigatória considera três moradoras e pode ser completada com recursos livres do Fundo, sem consumir a retenção já reservada. A evolução parte do Fundo livre do período anterior. Consulte o Termo para validar as regras.
 
 ## 5. Devoluções e encerramento
 
