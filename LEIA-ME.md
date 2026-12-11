@@ -6,7 +6,7 @@ Na aba **Moradoras e regras**, cadastre cada moradora, a data de entrada e, se o
 
 ## 2. Configure valores recorrentes
 
-- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. A marcação pré-Fundo é informativa no demonstrativo; o aporte bruto vigente continua sendo 20% do aluguel pago. Todas as despesas confirmadas afetam o caixa.
+- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. A marcação pré-Fundo é apenas informativa. O Fundo bruto mensal é a diferença entre três mensalidades de referência e os valores de referência do aluguel e do condomínio. Todas as despesas confirmadas afetam o caixa.
 - Em **Receitas mensais automáticas**, cadastre outras receitas recorrentes, se houver.
 - Confira o valor da mensalidade e os parâmetros do Termo.
 
@@ -22,7 +22,7 @@ Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confir
 
 O resumo, os saldos e o relatório respeitam o mês de referência selecionado. Use **Baixar relatório** para gerar um HTML que pode ser arquivado ou impresso. Confira os lançamentos e os valores calculados antes de cobrar, pagar ou devolver quantias.
 
-O aporte bruto mensal do Fundo corresponde a 20% do aluguel confirmado como pago ao locador. A taxa permanente para reparos é calculada à parte: 10% de (três mensalidades de referência menos aluguel, condomínio e internet de referência), sem depender do pagamento. Despesas do Fundo são rateadas apenas entre as participantes selecionadas e reduzem suas cotas individuais. Abra a aba Regras do aplicativo para conferir os cálculos e identificar diferenças do Termo ou etapas manuais.
+O Fundo bruto mensal corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A taxa permanente para reparos equivale a 10% do Fundo bruto e é apropriada integralmente todo mês, mesmo com vagas ou mensalidades não pagas; as cotas sem moradora são suportadas pelo próprio Fundo. Internet não integra essa fórmula. Despesas do Fundo podem ser rateadas entre participantes escolhidas e reduzem somente as respectivas cotas individuais. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
 
 ## 5. Regras do aplicativo
 
