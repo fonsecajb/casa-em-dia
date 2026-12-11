@@ -6,7 +6,7 @@ Na aba **Moradoras e regras**, cadastre cada moradora, a data de entrada e, se o
 
 ## 2. Configure valores recorrentes
 
-- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. Despesas marcadas pré-Fundo reduzem o saldo livre quando pagas. O Fundo bruto de referência é a diferença entre três mensalidades de referência e os valores de referência do aluguel e do condomínio; serve para calcular a retenção, sem ser somado novamente como entrada. O saldo livre considera rateios recebidos menos aluguel, condomínio e despesas confirmadas.
+- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. Aluguel e condomínio de referência entram uma vez no resultado do rateio; valores de condomínio acima da referência e despesas marcadas pré-Fundo reduzem o saldo livre quando pagos. O Fundo bruto de referência é a diferença entre três mensalidades de referência e os valores de referência do aluguel e do condomínio; serve para calcular a retenção, sem ser somado novamente como entrada. O saldo livre considera rateios recebidos menos aluguel, condomínio e despesas confirmadas.
 - Em **Receitas mensais automáticas**, cadastre outras receitas recorrentes, se houver.
 - Confira o valor da mensalidade e os parâmetros do Termo.
 
@@ -22,7 +22,7 @@ Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confir
 
 O resumo, os saldos e o relatório respeitam o mês de referência selecionado. Use **Baixar relatório** para gerar um HTML que pode ser arquivado ou impresso. Confira os lançamentos e os valores calculados antes de cobrar, pagar ou devolver quantias.
 
-O Fundo bruto mensal corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A taxa permanente para reparos equivale a 10% do Fundo bruto e é apropriada integralmente todo mês, mesmo com vagas ou mensalidades não pagas; as cotas sem moradora são suportadas pelo próprio Fundo. Internet não integra essa fórmula. Despesas do Fundo podem ser rateadas entre participantes escolhidas e reduzem somente as respectivas cotas individuais. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
+O Fundo bruto de referência corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A retenção para reparos equivale a 10% dessa referência. O saldo livre é calculado com rateios recebidos menos aluguel, condomínio e despesas efetivamente pagas; a referência não é contada novamente como entrada. Aluguel e condomínio de referência entram uma vez no resultado do rateio; excedentes de condomínio e despesas pré-Fundo reduzem o saldo livre quando confirmados. Consumos e déficits cobertos pelo Fundo são refletidos nas cotas individuais; despesas do Fundo podem ser rateadas entre participantes escolhidas. Lançamentos duplicados ficam visíveis e cada pagamento confirmado entra no saldo até ser excluído ou corrigido. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
 
 ## 5. Regras do aplicativo
 
@@ -48,3 +48,4 @@ Ao abrir o app de novo, ele tenta carregar o arquivo automaticamente. Se precisa
 ## Backups
 
 Use **Backup** ou **Exportar backup JSON** regularmente. O backup contém dados financeiros; guarde-o em local privado e não o envie ao repositório público.
+
