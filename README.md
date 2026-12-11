@@ -30,7 +30,7 @@ A competência começa no dia 10 e termina no dia 9 seguinte, por padrão; o in�
 
 ## Regras financeiras consideradas
 
-O aporte bruto mensal do Fundo corresponde a 20% do aluguel confirmado como pago ao locador. A taxa permanente para reparos tem outra base: 10% de (três mensalidades de referência menos aluguel, condomínio e internet de referência), independentemente do pagamento. A apropriação efetiva da taxa é limitada aos recursos disponíveis no Fundo. Despesas pagas pelo Fundo podem ser rateadas entre participantes escolhidas e reduzem somente as respectivas cotas individuais. A competência de referência é preservada mesmo quando o pagamento ocorre depois. Consulte a aba Regras do aplicativo para conferir a implementação e os pontos que ainda exigem procedimento manual ou divergem do Termo.
+O Fundo bruto mensal corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A taxa permanente para reparos equivale a 10% do Fundo bruto e é apropriada integralmente todo mês, mesmo com vagas ou mensalidades não pagas; as cotas sem moradora são suportadas pelo próprio Fundo. Internet não integra essa fórmula. Despesas do Fundo podem ser rateadas entre participantes escolhidas e reduzem somente as respectivas cotas individuais. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
 
 O relatório e a evolução financeira são limitados ao mês de referência selecionado. Confirme os valores antes de cobrar ou devolver qualquer quantia.
 
