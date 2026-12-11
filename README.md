@@ -12,6 +12,7 @@ O projeto é uma página estática: HTML, CSS e JavaScript em um único arquivo,
 - Cadastra moradoras e permite excluí-las definitivamente, removendo junto seus lançamentos e ajustes vinculados para não deixar registros órfãos.
 - Gera previsões mensais de mensalidades, receitas recorrentes e despesas padronizadas. Os lançamentos podem ser confirmados como pagos ou recebidos, e qualquer valor lançado pode ser editado.
 - Mostra mensalidades em aberto, rateios individuais, evolução do Fundo e relatórios mensais exportáveis; permite filtrar o livro-caixa por mês, intervalo ou todo o período disponível.
+- Inclui a aba **Regras do aplicativo**, que explica os cálculos e aponta diferenças e etapas ainda manuais em relação ao Termo.
 - Permite registrar devoluções e perdas do saldo individual do Fundo dentro dos limites apresentados no aplicativo.
 - Oferece backup e restauração em JSON.
 - Pode sincronizar os dados com um arquivo JSON em uma pasta escolhida do Google Drive.
@@ -29,7 +30,7 @@ A competência começa no dia 10 e termina no dia 9 seguinte, por padrão; o in�
 
 ## Regras financeiras consideradas
 
-O resultado de referência do Fundo parte dos rateios recebidos e desconta o aluguel e as despesas marcadas para abatimento pré-Fundo, somente depois de confirmadas. Déficits são cobertos primeiro pelo caixa operacional e depois pelo Fundo livre. A taxa permanente para reparos é calculada automaticamente todo mês: 10% de (três mensalidades de referência menos aluguel, condomínio e internet de referência), mesmo que esses valores ainda não tenham sido pagos. É uma retenção não reembolsável para reparos futuros. O saldo anterior do Fundo livre é carregado para a competência seguinte. Despesas pagas pelo Fundo reduzem o saldo e são distribuídas entre as moradoras conforme os lançamentos. A energia é registrada como despesa do Fundo. Confira o resultado com o Termo e os lançamentos.
+O aporte bruto mensal do Fundo corresponde a 20% do aluguel confirmado como pago ao locador. A taxa permanente para reparos tem outra base: 10% de (três mensalidades de referência menos aluguel, condomínio e internet de referência), independentemente do pagamento. A apropriação efetiva da taxa é limitada aos recursos disponíveis no Fundo. Despesas pagas pelo Fundo podem ser rateadas entre participantes escolhidas e reduzem somente as respectivas cotas individuais. A competência de referência é preservada mesmo quando o pagamento ocorre depois. Consulte a aba Regras do aplicativo para conferir a implementação e os pontos que ainda exigem procedimento manual ou divergem do Termo.
 
 O relatório e a evolução financeira são limitados ao mês de referência selecionado. Confirme os valores antes de cobrar ou devolver qualquer quantia.
 

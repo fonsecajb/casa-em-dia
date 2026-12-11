@@ -6,7 +6,7 @@ Na aba **Moradoras e regras**, cadastre cada moradora, a data de entrada e, se o
 
 ## 2. Configure valores recorrentes
 
-- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. Marque se cada despesa deve ser abatida antes do cálculo do Fundo.
+- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. A marcação pré-Fundo é informativa no demonstrativo; o aporte bruto vigente continua sendo 20% do aluguel pago. Todas as despesas confirmadas afetam o caixa.
 - Em **Receitas mensais automáticas**, cadastre outras receitas recorrentes, se houver.
 - Confira o valor da mensalidade e os parâmetros do Termo.
 
@@ -16,19 +16,23 @@ A competência padrão começa no dia 10 e termina no dia 9 seguinte; configure 
 
 Selecione o mês e clique em **Gerar receitas e despesas**. O aplicativo cria previsões de mensalidades para as moradoras ativas e lança receitas e despesas recorrentes uma vez por mês. Elas ficam pendentes até a confirmação.
 
-Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confirme os recebimentos e os demais pagamentos. Use **Editar valor** ao lado de qualquer lançamento para corrigir seu valor, mantendo a data, a competência e a situação. A data registrada na confirmação compõe o histórico financeiro. Para consultar um mês ou intervalo, use os campos **De/Até**; **Todo o período** mostra os lançamentos disponíveis até o mês ativo.
+Na aba **Mensalidades**, confirme os pagamentos. Na aba **Lançamentos**, confirme os recebimentos e os demais pagamentos. Use **Editar valor** ao lado de qualquer lançamento para corrigir seu valor, mantendo a data, a competência e a situação. Em despesas do Fundo, escolha as participantes em **Ratear esta despesa do Fundo entre**; a divisão é igual e fica vinculada ao mês de referência, mesmo se o pagamento ocorrer depois. A data registrada na confirmação compõe o histórico financeiro. Para consultar um mês ou intervalo, use os campos **De/Até**; **Todo o período** mostra os lançamentos disponíveis até o mês ativo.
 
 ## 4. Confira a prestação de contas
 
 O resumo, os saldos e o relatório respeitam o mês de referência selecionado. Use **Baixar relatório** para gerar um HTML que pode ser arquivado ou impresso. Confira os lançamentos e os valores calculados antes de cobrar, pagar ou devolver quantias.
 
-O resultado de referência do Fundo considera os rateios recebidos menos o aluguel e as despesas marcadas para abatimento pré-Fundo, apenas depois de confirmadas. Se o resultado for negativo, o caixa operacional o absorve primeiro; o que faltar é coberto pelo Fundo. A taxa permanente para reparos é calculada automaticamente: 10% de (três mensalidades de referência menos os valores de referência de aluguel, condomínio e internet), independentemente de pagamento. Essa retenção não é devolvida e destina-se a reparos futuros. A evolução parte do Fundo livre do período anterior. Consulte o Termo para validar as regras.
+O aporte bruto mensal do Fundo corresponde a 20% do aluguel confirmado como pago ao locador. A taxa permanente para reparos é calculada à parte: 10% de (três mensalidades de referência menos aluguel, condomínio e internet de referência), sem depender do pagamento. Despesas do Fundo são rateadas apenas entre as participantes selecionadas e reduzem suas cotas individuais. Abra a aba Regras do aplicativo para conferir os cálculos e identificar diferenças do Termo ou etapas manuais.
 
-## 5. Devoluções e encerramento
+## 5. Regras do aplicativo
+
+A aba **Regras do aplicativo** descreve as regras financeiras e contratuais consideradas, mostra como cada uma é aplicada e destaca o que precisa de conferência manual. A devolução paga encerra a cota individual; saldo residual não é uma segunda devolução nem uma perda.
+
+## 6. Devoluções e encerramento
 
 A aba **Devolução do Fundo** mostra saldos de moradoras com contrato encerrado, a devolução disponível e a memória do cálculo. A devolução só é lançada até o limite do saldo disponível e do Fundo livre, após as retenções obrigatórias. O pagamento confirmado também aparece no livro-caixa.
 
-## 6. Configure o Google Drive
+## 7. Configure o Google Drive
 
 A configuração inicial exige Client ID, chave de API e número do projeto do Google Cloud. A chave deve permitir as origens `https://fonsecajb.github.io/*` e `https://docs.google.com/*`, e somente as APIs Google Picker e Google Drive. O OAuth Client ID Web deve autorizar a origem `https://fonsecajb.github.io`.
 
