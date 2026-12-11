@@ -30,7 +30,7 @@ A competência começa no dia 10 e termina no dia 9 seguinte, por padrão; o in�
 
 ## Regras financeiras consideradas
 
-O Fundo bruto de referência corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A retenção para reparos equivale a 10% dessa referência. O saldo livre é calculado com rateios recebidos menos aluguel, condomínio e despesas efetivamente pagas; a referência não é contada novamente como entrada. Despesas pré-Fundo reduzem o saldo livre quando confirmadas. Consumos e déficits cobertos pelo Fundo são refletidos nas cotas individuais; despesas do Fundo podem ser rateadas entre participantes escolhidas. Lançamentos duplicados ficam visíveis e cada pagamento confirmado entra no saldo até ser excluído ou corrigido. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
+O Fundo bruto de referência corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A retenção para reparos equivale a 10% dessa referência. O saldo livre é calculado com rateios recebidos menos aluguel, condomínio e despesas efetivamente pagas; a referência não é contada novamente como entrada. Aluguel e condomínio de referência entram uma vez no resultado do rateio; excedentes de condomínio e despesas pré-Fundo reduzem o saldo livre quando confirmados. Consumos e déficits cobertos pelo Fundo são refletidos nas cotas individuais; despesas do Fundo podem ser rateadas entre participantes escolhidas. Lançamentos duplicados ficam visíveis e cada pagamento confirmado entra no saldo até ser excluído ou corrigido. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
 
 O relatório e a evolução financeira são limitados ao mês de referência selecionado. Confirme os valores antes de cobrar ou devolver qualquer quantia.
 
@@ -72,3 +72,4 @@ O GitHub Pages publica o `index.html` na raiz do repositório. Para manter o sit
 ## Privacidade e limites
 
 O repositório e o código do aplicativo são públicos. Não inclua neste repositório backups, nomes e dados financeiros das moradoras, chaves de API, arquivos de prestação de contas ou documentos contratuais. O aplicativo não processa pagamentos, não substitui conferência contábil e não possui autenticação própria; a autorização dos dados no Drive depende das permissões configuradas no Google.
+
