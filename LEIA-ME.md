@@ -6,7 +6,7 @@ Na aba **Moradoras e regras**, cadastre cada moradora, a data de entrada e, se o
 
 ## 2. Configure valores recorrentes
 
-- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. A marcação pré-Fundo é apenas informativa. O Fundo bruto mensal é a diferença entre três mensalidades de referência e os valores de referência do aluguel e do condomínio. Todas as despesas confirmadas afetam o caixa.
+- Em **Despesas mensais automáticas**, cadastre aluguel, internet e outras despesas fixas. Despesas marcadas pré-Fundo reduzem o saldo livre quando pagas. O Fundo bruto de referência é a diferença entre três mensalidades de referência e os valores de referência do aluguel e do condomínio; serve para calcular a retenção, sem ser somado novamente como entrada. O saldo livre considera rateios recebidos menos aluguel, condomínio e despesas confirmadas.
 - Em **Receitas mensais automáticas**, cadastre outras receitas recorrentes, se houver.
 - Confira o valor da mensalidade e os parâmetros do Termo.
 
