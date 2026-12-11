@@ -30,7 +30,7 @@ A competência começa no dia 10 e termina no dia 9 seguinte, por padrão; o in�
 
 ## Regras financeiras consideradas
 
-O Fundo bruto mensal corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A taxa permanente para reparos equivale a 10% do Fundo bruto e é apropriada integralmente todo mês, mesmo com vagas ou mensalidades não pagas; as cotas sem moradora são suportadas pelo próprio Fundo. Internet não integra essa fórmula. Despesas do Fundo podem ser rateadas entre participantes escolhidas e reduzem somente as respectivas cotas individuais. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
+O Fundo bruto de referência corresponde a três mensalidades de referência menos os valores de referência do aluguel e do condomínio. A retenção para reparos equivale a 10% dessa referência. O saldo livre é calculado com rateios recebidos menos aluguel, condomínio e despesas efetivamente pagas; a referência não é contada novamente como entrada. Despesas pré-Fundo reduzem o saldo livre quando confirmadas. Consumos e déficits cobertos pelo Fundo são refletidos nas cotas individuais; despesas do Fundo podem ser rateadas entre participantes escolhidas. Lançamentos duplicados ficam visíveis e cada pagamento confirmado entra no saldo até ser excluído ou corrigido. Abra a aba Regras do aplicativo para conferir os cálculos e as etapas manuais.
 
 O relatório e a evolução financeira são limitados ao mês de referência selecionado. Confirme os valores antes de cobrar ou devolver qualquer quantia.
 
